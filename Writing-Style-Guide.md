@@ -16,7 +16,7 @@ Use **bold** for definitions and _italic_ for emphasis. For example,
 * All consumers have _identical_ endowments.
 
 ## Titles and Headings
-* Capitalization of all words only for all titles.
+* Capitalization of all words for all titles.
   > Example “How it Works: Data, Variables and Names”
 
 # Adding References
