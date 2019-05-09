@@ -8,6 +8,8 @@ Sequences use curly brackets, such as `\{ x_t \}_{t=0}^{\infty}`
 
 The use of align environments can be done using the `\begin{algined} ... \end{aligned}` as it is not a full math environment and works within the equation wrapping of sphinx.
 
+"Independent and identically distributed" is abbreviated to "IID".
+
 ## Emphasis and Definitions
 
 Use **bold** for definitions and _italic_ for emphasis. For example,
