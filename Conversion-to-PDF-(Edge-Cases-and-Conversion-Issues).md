@@ -4,7 +4,6 @@
 | rst  | ipynb  | latex | impacts |  issue description | update | resolved |
 |----|---------|------|-----------|--------|----------|-------|
 | (   | %28 |  | headings | Opening bracket in the heading is replaced by %28 in ipynb file for HTML conversion but a bracket in the heading is simply ignored by pandoc and thus creates undefined reference issues  | extension | no |
-|----|---------|------|-----------|--------|----------|-------|
 | )   | %29 |  | headings | A closing bracket in the heading is replaced by %29 in ipynb file for HTML conversion but a bracket in the heading is simply ignored by pandoc and thus creates undefined reference issues  | extension | no |
 
 
