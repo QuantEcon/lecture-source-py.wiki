@@ -11,7 +11,7 @@
 | :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and also the internal link is broken for the lecture |  | no |
 | :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and because of \ref{} the internal link is broken for the lecture |  | no |
 | :cite:`Rust1996` | [[Rus96]](zreferences.html#rust1996) | \href{zreferences.html\#rust1996}{{[}Rus96{]}} | Citations | The cite key for example(Rus96) and the link is preventing pandoc to identify the exact cite label |  | no |
-| abc_xyz | abc-xyz | abc_xyz | labels/citations |  |  | no |
+| abc_xyz | abc-xyz | abc_xyz | labels/citations | The underscores and other special characters like "\" in labels is replaced by - in ipynb's which is creating undefined citations and refernces at some places in latex |  | no |
 
 **Update** locations should be:
 1. `rst` = rst files
