@@ -8,6 +8,7 @@
 | :label: abc  | <a id="abc"></a> |  | math equations | The HTML links are completely ignored by pandoc thus creating a reference issue if the equations are referenced later in the lecture |  | no |
 | .. _abc  | <a id="abc"></a> |  | sections | These labels are to refer to some particular part of the lecture and since HTML links are ignored by pandoc so again reference issues |  | no |
 | .. figure:: path/abc.png | <img src=""> |  | figures | Pandoc is ignoring the HTML links and thus ignoring the figures |  | no |
+| :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and also the internal link is broken for the lecture |  | no |
 
 **Update** locations should be:
 1. `rst` = rst files
