@@ -9,6 +9,9 @@
 | .. _abc  | <a id="abc"></a> |  | sections | These labels are to refer to some particular part of the lecture and since HTML links are ignored by pandoc so again reference issues |  | no |
 | .. figure:: path/abc.png | <img src=""> |  | figures | Pandoc is ignoring the HTML links and thus ignoring the figures |  | no |
 | :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and also the internal link is broken for the lecture |  | no |
+| :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and because of \ref{} the internal link is broken for the lecture |  | no |
+| :cite:`Rust1996` | [[Rus96]](zreferences.html#rust1996) | \href{zreferences.html\#rust1996}{{[}Rus96{]}} | Citations | The cite key for example(Rus96) and the link is preventing pandoc to identify the exact cite label |  | no |
+| abc_xyz | abc-xyz | abc_xyz | labels/citations |  |  | no |
 
 **Update** locations should be:
 1. `rst` = rst files
