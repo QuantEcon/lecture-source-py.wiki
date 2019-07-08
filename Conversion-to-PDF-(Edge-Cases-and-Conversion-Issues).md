@@ -3,7 +3,9 @@
 
 | rst  | ipynb  | latex | impacts |  issue description | update | resolved |
 |----|---------|------|-----------|--------|----------|-------|
-| (   | %28 |  | headings | html friendly %28 is used in preference to brackets, and no current option to pass through bracket to generated ipynb | extension | no |
+| (   | %28 |  | headings | A bracket in heading is replaced by %28 in ipynb file for HTML conversion but a bracket in the heading is simply ignored by pandoc and thus creates undefined reference issues  | extension | no |
+
+
 
 
 **Update** locations should be:
