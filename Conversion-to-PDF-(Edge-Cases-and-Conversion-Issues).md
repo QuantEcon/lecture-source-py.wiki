@@ -10,8 +10,7 @@
 | .. figure:: path/abc.png | <img src=""> |  | figures | Pandoc is ignoring the HTML links and thus ignoring the figures | [extension] ensure make pdf uses jupyter_images_markdown=True to include all images as markdown (scale cannot be used) and issue warning if user tries to set this in conf | https://github.com/QuantEcon/sphinxcontrib-jupyter/pull/211 (check-fix) |
 | :ref:`abc <label> | [abc](#label) | Section \ref{label} | internal links | Anything in between [] is replaced by section and also the internal link is broken for the lecture | [extension] write as \hyperlink{abc}{NAME} in `jupyter_target_pdf`  | https://github.com/QuantEcon/sphinxcontrib-jupyter/pull/210 (check fix) |
 | :cite:`Rust1996` | [[Rus96]](zreferences.html#rust1996) | \href{zreferences.html\#rust1996}{{[}Rus96{]}} | Citations | The cite key for example(Rus96) and the link is preventing pandoc to identify the exact cite label | [extension] write \cite{Rust1996} when using jupyter_target_pdf  | https://github.com/QuantEcon/sphinxcontrib-jupyter/pull/210 (check robustness) |
-
-| .. figure:: path/abc.png | "![path/abc.png](path/abc.png)  \n",  | \includegraphics{path/abc.png} | images position in pdfs | The images are aligned at left side and in some images(where image is the last line in markdown cell) latex is adding path as caption | ipynb should look like - "\\begin{figure}  \n", "\\centering  \n", "![path/abc.png](path/abc.png)  \n", "\\end{figure}  \n"|  |
+| .. figure:: path/abc.png | "![path/abc.png](path/abc.png)  \n",  | \includegraphics{path/abc.png} | images position in pdfs | The images are aligned at left side and in some images(where image is the last line in markdown cell) latex is adding path as caption | ipynb should look like - "\\begin{figure}  \n", "\\centering  \n", "![path/abc.png](path/abc.png)  \n", "\\end{figure}  \n"| - |
 
 ## Revisit once above are implemented to see if required
 
